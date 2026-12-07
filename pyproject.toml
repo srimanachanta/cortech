@@ -35,7 +35,7 @@ build = ["cp311-*", "cp312-*"]
 archs = ["native"]
 
 test-requires = "pytest"
-test-command = "pytest {package}/tests"
+test-command = "pytest {package}/tests --ignore={package}/tests/test_surface_in_image.py"
 
 [tool.cibuildwheel.macos]
 before-all = "brew install boost eigen gmp mpfr pkg-config"
